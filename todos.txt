@@ -1,5 +1,6 @@
 play
-run
-rest
+go
+hi
 sleep
 Merry
+added
